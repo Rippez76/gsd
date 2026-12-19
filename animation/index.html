@@ -12,7 +12,8 @@
   header h1 { margin:0 0 10px; font-size:clamp(21px,2.7vw,32px); }
   header p { margin:0; color:var(--dim); max-width:64ch; }
   main { max-width:1180px; margin:0 auto; padding:26px; display:grid;
-         grid-template-columns:repeat(auto-fit,minmax(330px,1fr)); gap:22px; }
+         grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr)); gap:22px; }
+  @media (max-width:360px) { main { padding:16px; } header { padding-left:16px; padding-right:16px; } }
   .card { border:1px solid var(--hair); border-radius:14px; padding:16px; background:rgba(255,255,255,.34); }
   .stage { padding:8px 10px 2px; }
   svg.mark { display:block; width:100%; height:auto; overflow:visible; }
