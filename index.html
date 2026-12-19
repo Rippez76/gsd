@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GSD - five animations built from the parts</title>
+<title>GSD - Word by word</title>
 <meta name="theme-color" content="#f4f0e6">
 <style>
   :root { --paper:#f4f0e6; --ink:#14120f; --dim:rgba(20,18,15,.55); --hair:rgba(20,18,15,.16); }
@@ -14,6 +14,9 @@
   main { max-width:1180px; margin:0 auto; padding:26px; display:grid;
          grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr)); gap:22px; }
   @media (max-width:360px) { main { padding:16px; } header { padding-left:16px; padding-right:16px; } }
+  main { max-width:760px; grid-template-columns:minmax(0,1fr); }
+  article.card:not(#word-by-word) { display:none; }
+  header { max-width:760px; }
   .card { border:1px solid var(--hair); border-radius:14px; padding:16px; background:rgba(255,255,255,.34); }
   .stage { padding:8px 10px 2px; }
   svg.mark { display:block; width:100%; height:auto; overflow:visible; }
@@ -101,9 +104,7 @@
   @keyframes lit { 0%,100% { opacity:.45; } 12% { opacity:1; } 40% { opacity:.45; } }
 </style></head>
 <body>
-<header><h1>Five animations, built from the parts</h1>
-<p>Each card moves the individual parts, not the flat lockup: characters stagger, letters react,
-the star carries its own momentum. Every card replays on its button.</p></header>
+<header><h1>Word by word</h1></header>
 <main>
 <article class="card c-set" data-key="set">
   <div class="stage"><svg class="mark" data-c="'set'" viewBox="412 89 584 576" role="img" aria-label="01 Set &amp; print animation"><g class="all"><g class="part p-G" data-part="G" data-word="" style="--ex:-118px;--ey:57px"><g class="glyph"><g transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)"><path d="M4373 3538 l-113 -112 0 -439 0 -440 107 -108 107 -109 676 0 676 0
